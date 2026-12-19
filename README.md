@@ -24,14 +24,6 @@ Applied statistical analysis and machine learning to manufacturing datasets to p
 **Machine Learning Intern — Infosys Springboard** · *Bengaluru (Dec 2025 – Feb 2026)*  
 Built the data preprocessing and multi-objective evaluation pipeline for EcoPack, benchmarking a 600-material catalog across carbon emissions, unit cost, physical properties, and biodegradability.
 
-## Featured Projects
-
-| Project | Overview | Links |
-| :--- | :--- | :--- |
-| **Credit Risk Predictor** | End-to-end borrower risk scoring system trained on 150,000 records, featuring automated retraining, data-drift checks, model quality gates, and a live prediction dashboard. | [GitHub](https://github.com/Praveenk2324/Credit-Risk-Scoring) · [Live Demo](https://kprav-credit-risk-scoring-c5rmcbca4ivytn9q8fmycd.streamlit.app/) |
-| **TurboFan Predictive Maintenance** | Jet-engine health monitoring platform that forecasts remaining useful life, detects abnormal sensor behavior, and pairs telemetry with a diagnostic assistant over 1,500 maintenance logs. | [GitHub](https://github.com/Praveenk2324/Predictive-Maintenance) |
-| **EcoPackAI** | Sustainable packaging optimizer that estimates shipment emissions and cost, ranking 600+ materials in real time across eco-focused, cost-focused, or balanced priorities. | [GitHub](https://github.com/Praveenk2324/EcoPack-AI) · [Live Demo](https://ecopack-ai-ojwg.onrender.com/) |
-
 ## Education 
 
 - **B.E. in Artificial Intelligence and Machine Learning** — The Oxford College of Engineering, Bengaluru *(2026)*
