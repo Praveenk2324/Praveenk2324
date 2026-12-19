@@ -32,6 +32,4 @@ Built the data preprocessing and multi-objective evaluation pipeline for EcoPack
 
 Always happy to connect about ML systems, interesting datasets, or new opportunities.
 
-- **LinkedIn:** [linkedin.com/in/praveen-k-962171259](https://www.linkedin.com/in/praveen-k-962171259/)
 - **Email:** [praveennithishan2005@gmail.com](mailto:praveennithishan2005@gmail.com)
-- **GitHub:** [github.com/Praveenk2324](https://github.com/Praveenk2324)
